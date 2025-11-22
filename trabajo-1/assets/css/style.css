@@ -1,0 +1,105 @@
+h1{
+    text-align: center; /* Centra el texto del encabezado h1 */
+    color: rgb(255, 255, 255);
+}
+h2{
+    text-align: center; /* Centra el texto del encabezado h2 */
+    color: rgb(12, 11, 12);
+}
+ul{
+    list-style-type: square; /* Cambia el estilo de viñeta a cuadrado */
+   margin-left: 20px; /* Añade un margen izquierdo para separar la lista del borde */
+    color:rgb(231, 190, 242);
+}   
+footer{
+    text-align: center; /* Centra el texto del pie de página */
+    font-size: 14px; /* Establece el tamaño de fuente del pie de página */
+    color: rgb(90, 84, 84); /* Cambia el color del texto del pie de página a gris */
+}
+body{
+    background-image:url(../img/fondo..png); /* Establece la imagen de fondo para el cuerpo de la página */     
+    background-size: cover; /* Hace que la imagen de fondo cubra toda el área del cuerpo */     
+    background-attachment: fixed; /* Hace que la imagen de fondo permanezca fija al desplazarse */     
+    background-position: center; /* Centra la imagen de fondo */    
+}   
+p1{
+    color: rgb(2, 2, 2);
+    font-weight: bold;
+    text-decoration: underline;
+}
+.contenedor-info{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+.contenedor-info img{
+    margin-left: auto  ;
+}
+.contenedor-info aside{
+    display: flex  ;
+    align-items:flex-start ;
+    justify-content: space-between ;
+    gap: 20px  ;
+    margin-top: 20px ;
+}
+ .promo-rubor{
+    display: flex;
+    align-self: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}   
+.texto-rubor{
+     flex-grow: 1;
+}
+nav ul {
+     list-style: none;
+     padding: 0;
+     margin: 0;
+     display: flex;
+     gap: 20px;
+}   
+nav li{
+    font-size: 18px;
+}
+.contenedor {
+    display: flex;
+    gap: 20px  ;
+    margin: 20px;
+}
+section{
+    width: 70%;
+    background: rgb(198, 181, 234);
+    padding: 20px;
+    border-radius: 10px;
+}
+article{
+  margin-top: 20px;
+  background: rgb(110, 94, 215);
+  padding: 15px;
+  border-radius: 10px;
+}
+h4{
+    text-align: center;
+    color: rgb(95, 30, 245);
+    text-decoration: overline   ;
+}
+h5{
+    text-align: center;
+    color: rgb(99, 21, 255);
+}
+aside{
+    width: 25%;
+    background: rgb(218, 165, 255);
+    padding: 20px;
+    border-radius: 10px;
+}
+.promo-codigo{
+    text-align: center;
+    background: rgb(246, 238, 255);
+    padding: 8px;
+    border-radius: 5px;
+    margin: 20px;
+}
+
