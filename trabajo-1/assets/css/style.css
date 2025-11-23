@@ -103,3 +103,14 @@ aside{
     margin: 20px;
 }
 
+h1{
+    font-style:italic ;
+    font-family: Georgia ;  
+}
+
+body { 
+    font-family: 'Times New Roman';
+}
+h2 {
+    font-family:'Lucida Sans';
+}
